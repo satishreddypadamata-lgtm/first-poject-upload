@@ -1,0 +1,52 @@
+.h1 {
+    color:blue;
+    font-size: 20 px;
+    margin-bottom: 10 px;
+    text-align: center;
+}
+#tech {
+    color: red;
+    font-size: 16 px;
+    margin-bottom: 6 px;
+    text-align: right;
+}
+.p {
+    color: green;
+    font-size: 14 px;
+    margin-bottom: 4 px;
+    text-align: left;
+} 
+#flowers {
+    color: purple;
+    font-size: 18 px;
+    margin-bottom: 8 px;
+    text-align: center;
+}  
+#nav {
+    background-color: skyblue;
+    padding: 10 px;
+    text-align: center;
+}
+.list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: right;
+}
+#nature {
+    width: 100 px;
+    border-collapse: collapse;
+}
+#language {
+    width: 200 px;
+    border-collapse: collapse;
+}
+#aiml {
+    width: 300 px;
+    border-collapse: collapse;
+}
+#bod{
+    background-color: lightgray;
+    align-items: center;
+    align-content: center;
+}
