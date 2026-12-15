@@ -31,7 +31,7 @@
     list-style-type: none;
     padding: 0;
     margin: 0;
-    text-align: right;
+    text-align: center;
 }
 #nature {
     width: 100 px;
@@ -46,7 +46,14 @@
     border-collapse: collapse;
 }
 #bod{
-    background-color: lightgray;
+    background-color: darkpink;
     align-items: center;
     align-content: center;
+}
+#img {
+    display: block;
+    margin: 10px auto;
+    width: 400px;
+    height: 300px;
+    align-items: center;
 }

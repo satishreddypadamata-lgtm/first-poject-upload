@@ -1,0 +1,51 @@
+.container{
+    background-color:white;
+    display:grid;
+}
+.header{
+    background-color: blue;
+    display:flex;
+    justify-content: center;
+    height: 150px;
+    border-radius: 10px;
+}
+.main{
+    background-color:white;
+    display:flex;
+    justify-content: flex-start;
+    grid-template-columns: 500px 500px;  
+    height: 300px;   
+}
+.image{
+    background-color: white;
+    display:flex;
+    justify-content: right;
+    margin-left: 500px;
+}
+.footer{
+    background-color: red;
+    display:flex;
+    justify-content: center;
+    height: 150px;
+}  
+.form{
+    border:1px solid black;
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 50px;
+    background-color: lightblue;
+}
+label{
+    margin-left: 50px;
+    color: red;
+    border-radius: 20px;
+}
+button{
+    margin-left: 50px;
+    background-color: yellow;
+    color: white;
+    border-radius: 5px;
+    height: 40px;
+    margin-top: 50px;
+}

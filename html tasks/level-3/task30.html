@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <label>Student Name:</label><br>
+            <input type="text" placeholder="Enter your name"
+                 maxlength="30"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email"
+                   ><br><br>
+
+            <label>Mobile Number:</label><br>
+            <input type="tel" placeholder="Enter mobile number"
+                    maxlength="10"><br><br>
+
+            <label>Age:</label><br>
+            <input type="number" min="15" max="25"
+                   placeholder="Enter your age" ><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date"><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Course Details</legend>
+
+            <label>Select Course:</label><br>
+            <select>
+                <option value="">Choose Course</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>Mechanical</option>
+            </select><br><br>
+
+            <label>Address:</label><br>
+            <textarea placeholder="Enter your address"
+                      maxlength="100"></textarea><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>
