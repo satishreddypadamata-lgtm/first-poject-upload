@@ -1,0 +1,12 @@
+tel=float(input("enter no of marks"))
+hin=float(input("enter no of marks"))
+eng=float(input("enter no of marks"))
+maths=float(input("enter no of marks"))
+soc=float(input("enter no of marks"))
+avg=tel+hin+eng+maths+soc%5
+print(tel)
+print(hin)
+print(eng)
+print(maths)
+print(soc)
+print(avg)

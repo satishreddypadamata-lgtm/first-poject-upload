@@ -1,0 +1,5 @@
+a=float(input("enter a number:"))
+b=float(input("enter b number:"))
+print(a>=b and a<=b)
+print(a>b or a<=b)
+print(not(a>b))

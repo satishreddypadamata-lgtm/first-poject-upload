@@ -1,0 +1,7 @@
+divid=float(input("enter dividend:"))
+quotient=float(input("enter quotient value:"))
+divisor=float(input("enter divisor:"))
+remainder=divid-(quotient*divisor)
+print("dividend:",divid)
+print("quotient:",quotient)
+print("remainder:",remainder)

@@ -1,0 +1,8 @@
+a=float(input("enter a number:"))
+b=float(input("enter b number:"))
+print(a)
+print(b)
+print(a<b)
+print(a>b)
+print(a<=b)
+print(a>=b)
